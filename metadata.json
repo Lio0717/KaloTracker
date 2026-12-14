@@ -1,0 +1,6 @@
+{
+  "name": "KaloTracker",
+  "description": "AI-powered calorie tracking and nutritional meal analysis using Gemini multimodal vision.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

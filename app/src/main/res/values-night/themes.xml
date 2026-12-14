@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KaloTracker" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0B100D</item>
+    </style>
+</resources>
